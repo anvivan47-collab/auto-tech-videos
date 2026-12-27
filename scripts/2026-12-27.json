@@ -1,12 +1,16 @@
 {
   "date": "2026-12-27",
-  "topic": "Đổi DNS điện thoại chặn quảng cáo toàn diện khi lướt web",
-  "voiceover": "Điện thoại của bạn liên tục hiện quảng cáo phiền toái khi lướt web hoặc chơi game? Hãy vào ngay Cài đặt, tìm kiếm mục DNS riêng tư. Chọn 'Tên máy chủ của nhà cung cấp DNS' và nhập vào chữ 'dns.adguard.com'. Lưu lại và tận hưởng ngay không gian mạng sạch bóng quảng cáo, lại còn bảo mật hơn rất nhiều. Lưu lại và thử ngay nhé!",
+  "topic": "Hẹn giờ gửi tin nhắn Zalo/Messenger tự động",
+  "voiceover": "Quên chúc mừng sinh nhật người yêu đúng giờ G? Hay sợ làm phiền đồng nghiệp lúc nửa đêm khi nhớ ra công việc? Đừng lo, đây là cách hẹn giờ gửi tin nhắn cực hay trên điện thoại mà ít ai biết. Bạn chỉ cần mở ứng dụng phím tắt thông minh có sẵn trên máy, thiết lập nội dung tin nhắn, chọn thời gian cụ thể và bấm lưu. Đến đúng giờ đó, điện thoại sẽ tự động gửi đi mà không cần bạn phải chạm tay vào màn hình nữa. Thử ngay tính năng này để không bao giờ bỏ lỡ những lời chúc quan trọng nhé!",
   "scenes": [
-    "Ghét quảng cáo khi lướt web?",
-    "Nhập ngay 1 dòng mã bí mật",
-    "Lướt web cực sạch, không quảng cáo"
+    "Hay quên gửi tin nhắn quan trọng?",
+    "Mẹo hẹn giờ gửi tự động cực đỉnh",
+    "Không lo lỡ hẹn, tiết kiệm thời gian!"
   ],
-  "capcut_guide": "Phần 1: Quay màn hình điện thoại đang hiện quảng cáo khó chịu khi lướt web. Phần 2: Thao tác nhanh các bước vào Cài đặt -> DNS riêng tư -> Nhập mã. Phần 3: So sánh màn hình lướt web mượt mà không còn một bóng quảng cáo.",
-  "caption": "Mẹo hay điện thoại giúp chặn sạch quảng cáo cực kỳ đơn giản mà không cần cài app bên thứ ba. #meodienthoi #thuthuatphone #mepanhnhanh #congnghe #learnontiktok"
+  "capcut_guide": {
+    "part_1": "0s - 10s: Quay cận cảnh khuôn mặt tiếc nuối khi quên việc, cắt nhanh sang màn hình điện thoại.",
+    "part_2": "10s - 25s: Quay màn hình thao tác các bước thiết lập phím tắt và chọn thời gian gửi tin nhắn.",
+    "part_3": "25s - 45s: Hiệu ứng tin nhắn tự động bay đi, chèn cảnh thảnh thơi không lo quên việc."
+  },
+  "caption": "Mẹo hẹn giờ gửi tin nhắn tự động trên điện thoại giúp bạn không bao giờ bỏ lỡ khoảnh khắc quan trọng. #meodienthoai #thuthuatdienthoai #congnghe #hienthotinnhan #learnontiktok"
 }
