@@ -1,16 +1,16 @@
 {
   "date": "2026-12-27",
-  "topic": "Hẹn giờ gửi tin nhắn Zalo/Messenger tự động",
-  "voiceover": "Quên chúc mừng sinh nhật người yêu đúng giờ G? Hay sợ làm phiền đồng nghiệp lúc nửa đêm khi nhớ ra công việc? Đừng lo, đây là cách hẹn giờ gửi tin nhắn cực hay trên điện thoại mà ít ai biết. Bạn chỉ cần mở ứng dụng phím tắt thông minh có sẵn trên máy, thiết lập nội dung tin nhắn, chọn thời gian cụ thể và bấm lưu. Đến đúng giờ đó, điện thoại sẽ tự động gửi đi mà không cần bạn phải chạm tay vào màn hình nữa. Thử ngay tính năng này để không bao giờ bỏ lỡ những lời chúc quan trọng nhé!",
+  "topic": "Đổi đuôi ảnh HEIC sang JPG tự động không cần app",
+  "voiceover": "Điện thoại iPhone chụp ảnh nặng quá, gửi cho bạn bè toàn bị lỗi định dạng HEIC không mở được? Thay vì phải tải app chuyển đổi rườm rà hay lên web mất thời gian, hãy làm ngay cách này. Vào mục Cài đặt, chọn Camera, tiếp tục chọn Định dạng và đổi từ 'Tương thích nhất' sang 'Hiệu suất cao'. À nhầm, đổi ngược lại thành 'Tương thích nhất' nhé! Ngay lập tức, mọi bức ảnh bạn chụp sẽ tự động lưu dưới dạng JPG phổ biến, gửi đi đâu cũng mở được ngay mà không cần qua trung gian nào nữa. Lưu lại ngay mẹo cực hay này nhé!",
   "scenes": [
-    "Hay quên gửi tin nhắn quan trọng?",
-    "Mẹo hẹn giờ gửi tự động cực đỉnh",
-    "Không lo lỡ hẹn, tiết kiệm thời gian!"
+    "Lỗi gửi ảnh iPhone qua máy khác?",
+    "Đổi 1 chạm trong Cài đặt camera!",
+    "Ảnh tự động là JPG, gửi đâu cũng mượt!"
   ],
   "capcut_guide": {
-    "part_1": "0s - 10s: Quay cận cảnh khuôn mặt tiếc nuối khi quên việc, cắt nhanh sang màn hình điện thoại.",
-    "part_2": "10s - 25s: Quay màn hình thao tác các bước thiết lập phím tắt và chọn thời gian gửi tin nhắn.",
-    "part_3": "25s - 45s: Hiệu ứng tin nhắn tự động bay đi, chèn cảnh thảnh thơi không lo quên việc."
+    "part_1": "Quay màn hình thao tác lỗi gửi ảnh HEIC và giao diện Cài đặt trên iPhone, tốc độ nhanh, chèn hiệu ứng zoom in.",
+    "part_2": "Cận cảnh thao tác bấm chọn phần Định dạng và chuyển đổi tùy chọn trong Cài đặt camera, thêm âm thanh pop vui nhộn.",
+    "part_3": "Hiển thị kết quả chia sẻ ảnh định dạng JPG thành công qua ứng dụng nhắn tin, kèm icon check xanh."
   },
-  "caption": "Mẹo hẹn giờ gửi tin nhắn tự động trên điện thoại giúp bạn không bao giờ bỏ lỡ khoảnh khắc quan trọng. #meodienthoai #thuthuatdienthoai #congnghe #hienthotinnhan #learnontiktok"
+  "caption": "Mẹo chuyển đổi định dạng ảnh iPhone sang JPG cực nhanh không cần app phụ. Thử ngay nhé! #meohay #iphonetips #congnghe #hoidapcongnghe #learnontiktok"
 }
