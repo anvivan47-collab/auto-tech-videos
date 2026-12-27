@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-27",
+  "topic": "Định vị điện thoại khi bị mất trộm ngay cả khi đã tắt nguồn",
+  "voiceover": "Điện thoại của bạn vừa bị trộm và chúng đã tắt nguồn? Đừng hoảng loạn! Hầu hết smartphone hiện đại đều có tính năng ẩn giúp định vị vị trí ngay cả khi máy không lên nguồn. Vào ngay phần Cài đặt, tìm đến mục Bảo mật hoặc Tìm thiết bị của tôi, sau đó bật tính năng 'Tìm kiếm ngoại tuyến' hoặc 'Bluetooth background'. Từ bây giờ, chiếc điện thoại tắt nguồn của bạn vẫn sẽ phát ra tín hiệu Bluetooth ẩn, được kết nối với hàng triệu điện thoại xung quanh để gửi vị trí chính xác về cho bạn. Lưu lại ngay mẹo cực kỳ quan trọng này để bảo vệ tài sản nhé!",
+  "scenes": [
+    "Điện thoại tắt nguồn vẫn tìm được?",
+    "Bật ngay tính năng 'Tìm kiếm ngoại tuyến'",
+    "Bảo vệ điện thoại khỏi mất cắp"
+  ],
+  "capcut_guide": {
+    "part_1": "0-10s: Quay cận cảnh màn hình điện thoại đang hiện giao diện cài đặt, hiệu ứng chữ phóng to từ 'Tắt nguồn' tạo sự tò mò.",
+    "part_2": "10-25s: Thao tác vuốt chọn tính năng tìm kiếm ngoại tuyến, chèn hiệu ứng mũi tên trỏ vào các mục quan trọng.",
+    "part_3": "25-45s: Cảnh cuối minh họa bằng hình ảnh bản đồ định vị trên điện thoại khác, kèm icon ổ khóa bảo vệ."
+  },
+  "caption": "Mẹo cực hay giúp định vị điện thoại ngay cả khi đã tắt nguồn mà ít ai biết. Xem ngay để bảo vệ thiết bị của bạn! #meodienthoai #baomat #thuthuatnhanh #congnghe #learnontiktok"
+}
