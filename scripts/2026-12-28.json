@@ -1,16 +1,16 @@
 {
   "date": "2026-12-28",
-  "topic": "Truyền nhanh file dung lượng lớn giữa điện thoại và máy tính không cần cáp",
-  "voiceover": "Điện thoại đầy bộ nhớ mà tìm mãi không thấy dây cáp để truyền file sang máy tính? Thử ngay cách này cực nhanh và không cần cài app phụ. Trên máy tính và điện thoại, bạn chỉ cần truy cập vào trang web Snapdrop.net. Miễn là cả hai thiết bị cùng kết nối chung một mạng Wi-Fi, chúng sẽ tự động nhận diện ra nhau. Lúc này, bạn chỉ cần chọn ảnh, video hoặc tài liệu cần chuyển, bấm gửi là file nặng cỡ nào cũng bay qua máy tính trong chớp mắt. Lưu lại và thử ngay nhé!",
+  "topic": "Đổi vị trí camera an ninh góc chết thành góc nhìn toàn cảnh bằng ống kính ảo",
+  "voiceover": "Nhà bạn có góc chết camera an ninh mà không muốn mua thêm thiết bị mới? Hãy thử ngay mẹo chỉnh góc nhìn toàn cảnh cực dễ này. Vào ứng dụng quản lý camera, chọn phần Cài đặt thiết bị, tìm đến mục Chế độ hiển thị và bật tính năng Xoay hình ảnh kết hợp thu phóng kỹ thuật số. Ngay lập tức, khung hình sẽ được mở rộng, bao quát toàn bộ căn phòng mà không bị bỏ sót bất kỳ góc khuất nào. Lưu lại và kiểm tra camera nhà bạn ngay nhé!",
   "scenes": [
-    "Hết dung lượng điện thoại nhưng mất dây cáp?",
-    "Chỉ cần chung Wi-Fi, truy cập Snapdrop.net",
-    "Truyền file nặng trong chớp mắt không cần app!"
+    "Góc chết camera khiến bạn lo lắng?",
+    "Bật ngay tính năng ẩn này để mở rộng góc nhìn",
+    "Toàn cảnh rõ nét không cần tốn tiền mua máy mới!"
   ],
   "capcut_guide": {
-    "phan_1": "0s - 3s: Quay cận cảnh điện thoại đang báo đầy bộ nhớ, chèn hiệu ứng âm thanh lỗi.",
-    "phan_2": "3s - 25s: Quay màn hình thao tác truy cập Snapdrop.net trên cả điện thoại và máy tính, kéo thả file truyền qua lại cực mượt.",
-    "phan_3": "25s - 45s: Hiển thị kết quả file đã chuyển xong, icon cười hài lòng kèm CTA kêu gọi lưu video."
+    "part_1": "Quay cận cảnh màn hình điện thoại đang mở ứng dụng camera với góc khuất, hiệu ứng chuyển cảnh nhanh.",
+    "part_2": "Quay thao tác chạm vào phần cài đặt và bật tính năng mở rộng góc nhìn trên màn hình.",
+    "part_3": "So sánh trước và sau khi chỉnh sửa, khung hình rộng hơn rõ rệt kèm hiệu ứng vạch sáng nhấn mạnh."
   },
-  "caption": "Mẹo truyền file siêu tốc giữa điện thoại và máy tính không cần cáp hay ứng dụng trung gian. Thử ngay nhé! #meocongnghe #meprovat #thanhcongnghe #hoidapcongnghe #learnontiktok"
+  "caption": "Mẹo tận dụng camera an ninh cực hay giúp quét sạch mọi góc chết trong nhà mà không tốn một xu! #MeoHay #CameraAnNinh #CongNghe #LearnOnTikTok #MecCongNghe"
 }
