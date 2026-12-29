@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "topic": "Sử dụng tính năng Smart Reply (Trả lời thông minh) bằng AI trên điện thoại để nhắn tin nhanh",
+  "voiceover": "Điện thoại của bạn đã có tính năng trả lời thông minh bằng AI, giúp tiết kiệm tối đa thời gian nhắn tin mỗi ngày. Thay vì phải gõ từng chữ khi đang bận, điện thoại sẽ tự động phân tích nội dung tin nhắn đến và gợi ý sẵn các câu trả lời ngắn gọn, chuẩn xác ngay bên dưới. Bạn chỉ cần chạm một lần là xong, cực kỳ tiện lợi khi đang lái xe hay họp hành. Hãy vào ngay phần Cài đặt, tìm kiếm từ khóa Trợ lý thông minh hoặc Smart Reply và bật tính năng này lên ngay nhé!",
+  "scenes": [
+    "Nhắn tin không cần gõ chữ?",
+    "Chạm 1 lần - Trả lời xong ngay!",
+    "Bật ngay tính năng ẩn này nhé!"
+  ],
+  "capcut_guide": {
+    "phan_1": "0-10s: Quay cận cảnh màn hình điện thoại đang nhận tin nhắn và xuất hiện gợi ý trả lời tự động. Thêm hiệu ứng phóng to.",
+    "phan_2": "10-25s: Thao tác bấm vào câu trả lời gợi ý cực nhanh. Chèn hiệu ứng chuyển cảnh mượt mà.",
+    "phan_3": "25-45s: Quay màn hình thao tác vào Cài đặt để bật tính năng. Chèn mũi tên chỉ dẫn màu đỏ."
+  },
+  "caption": "Mẹo dùng AI trả lời tin nhắn cực nhanh trên điện thoại mà ít ai biết! #MeoHay #CongNghe #ThuThuatDienThoai #AI"
+}
