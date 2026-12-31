@@ -1,12 +1,16 @@
 {
   "date": "2026-12-31",
-  "topic": "Đổi đuôi ảnh HEIC sang JPG tự động không cần app",
-  "voiceover": "Điện thoại iPhone chụp ảnh nặng quá, gửi cho bạn bè toàn bị lỗi định dạng HEIC không xem được? Chỉ cần vào Cài đặt, chọn mục Camera, tiếp tục chọn Định dạng và đổi từ 'Tương thích nhất' sang 'Giữ lại định dạng cao nhất'? À không, hãy chọn 'Tự động' ở phần 'Chuyển sang Mac hoặc PC' là xong! Từ nay khi bạn chia sẻ ảnh qua Zalo hay máy tính, điện thoại sẽ tự động đổi sang định dạng JPG cực kỳ phổ biến mà không cần cài thêm bất kỳ ứng dụng trung gian nào nữa. Thử ngay nhé!",
+  "topic": "Đổi biểu tượng ứng dụng ẩn (Stealth Icon) trên điện thoại để chống người lạ tò mò",
+  "voiceover": "Điện thoại có quá nhiều ứng dụng nhạy cảm mà sợ người khác tắp tò mò mở xem? Thử ngay cách này để biến icon thành một ứng dụng vô hại nhé! Vào phần cài đặt bảo mật của điện thoại, chọn mục Ứng dụng ẩn hoặc Không gian riêng tư. Sau đó chọn app bạn muốn giấu, bật tính năng thay đổi biểu tượng và ngụy trang nó thành một chiếc máy tính bỏ túi hay ứng dụng thời tiết. Từ nay, ai cầm máy cũng chỉ thấy mấy app bình thường, hoàn toàn an tâm không sợ bị soi mói quyền riêng tư nữa. Lưu lại làm ngay nhé!",
   "scenes": [
-    "Lỗi HEIC khi gửi ảnh?",
-    "Đổi 1 chạm không cần app",
-    "Ảnh JPG gửi đi cực mượt"
+    "Sợ người lạ tò mò mở app riêng tư?",
+    "Biến icon nhạy cảm thành máy tính bỏ túi!",
+    "Bảo mật tuyệt đối, không sợ bị soi mói!"
   ],
-  "capcut_guide": "Phần 1: Quay màn hình thao tác vào Cài đặt > Camera trên iPhone. Phần 2: Zoom cận cảnh vào mục Định dạng và tùy chọn chuyển đổi. Phần 3: Hiển thị kết quả chia sẻ ảnh qua Zalo định dạng JPG thành công.",
-  "caption": "Mẹo đổi đuôi ảnh HEIC sang JPG tự động trên iPhone cực nhanh không cần app bên thứ ba. #meodienthoai #iphonetips #thuthuatiphone #learnontiktok"
+  "capcut_guide": [
+    "Phần 1 (0-15s): Quay màn hình thao tác vào Cài đặt -> Bảo mật -> Ứng dụng ẩn. Hiệu ứng zoom vào ngón tay.",
+    "Phần 2 (15-35s): Thao tác chọn app nhạy cảm, đổi icon thành ứng dụng máy tính. Chèn text động trực quan.",
+    "Phần 3 (35-50s): Show màn hình chính chỉ còn app máy tính để đánh lừa thị giác. Hiệu ứng mỉm cười hài lòng."
+  ],
+  "caption": "Mẹo ẩn ứng dụng cực hay trên điện thoại giúp bạn bảo vệ quyền riêng tư tuyệt đối khỏi những ánh mắt tò mò. #meodienthoai #baomattruonghop #meohay #congnghe #learnontiktok"
 }
