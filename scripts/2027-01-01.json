@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-01",
+  "topic": "Quét và chặn thiết bị lạ kết nối trộm Wi-Fi nhà bạn ngay trên điện thoại",
+  "voiceover": "Mạng Wi-Fi nhà bạn tự nhiên chậm bất thường? Rất có thể hàng xóm đang dùng ké mà bạn không biết. Hãy mở ngay ứng dụng quản lý modem trên điện thoại, vào mục danh sách thiết bị kết nối. Nhìn thấy cái tên lạ hoắc nào đang ké mạng thì chọn ngay tính năng Chặn địa chỉ MAC. Lập tức thiết bị đó bị đá văng ra ngoài, không cách nào truy cập lại được nữa. Tốc độ mạng nhà bạn sẽ mượt mà trở lại ngay lập tức. Thử ngay nhé!",
+  "scenes": [
+    "Wi-Fi chậm lag vì có người dùng ké?",
+    "Cách chặn thiết bị lạ ngay trên điện thoại",
+    "Mạng mượt trở lại chỉ trong 1 nốt nhạc"
+  ],
+  "capcut_guide": {
+    "phan_1": "0-15s: Quay màn hình điện thoại vào ứng dụng quản lý modem hoặc cài đặt Wi-Fi, thêm hiệu ứng zoom phóng to vào phần danh sách thiết bị.",
+    "phan_2": "15-40s: Thao tác nhấp vào nút chặn thiết bị lạ, chèn hiệu ứng âm thanh 'bụp' hoặc tiếng báo động vui nhộn.",
+    "phan_3": "40-50s: Hiển thị giao diện tốc độ mạng nhảy vọt với text động, kèm lời kêu gọi hành động."
+  },
+  "caption": "Mẹo nhỏ giúp bạn kiểm tra và đá bay kẻ xài chùa Wi-Fi nhà mình cực nhanh. #meocongnghe #wifi #thuthoidiendong #learnontiktok"
+}
