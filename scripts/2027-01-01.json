@@ -1,16 +1,12 @@
 {
   "date": "2027-01-01",
-  "topic": "Quét và chặn thiết bị lạ kết nối trộm Wi-Fi nhà bạn ngay trên điện thoại",
-  "voiceover": "Mạng Wi-Fi nhà bạn tự nhiên chậm bất thường? Rất có thể hàng xóm đang dùng ké mà bạn không biết. Hãy mở ngay ứng dụng quản lý modem trên điện thoại, vào mục danh sách thiết bị kết nối. Nhìn thấy cái tên lạ hoắc nào đang ké mạng thì chọn ngay tính năng Chặn địa chỉ MAC. Lập tức thiết bị đó bị đá văng ra ngoài, không cách nào truy cập lại được nữa. Tốc độ mạng nhà bạn sẽ mượt mà trở lại ngay lập tức. Thử ngay nhé!",
+  "topic": "Sử dụng tính năng Smart Clipboard (Bộ nhớ tạm thông minh) để lưu và quản lý lịch sử copy-paste trên điện thoại",
+  "voiceover": "Điện thoại của bạn chắc chắn có tính năng này nhưng ít ai biết. Bình thường bạn chỉ copy và dán được một đoạn văn bản duy nhất đúng không? Hãy thử mở bàn phím lên, bấm vào biểu tượng bốn ô vuông hoặc dấu ba chấm, sau đó chọn Bộ nhớ tạm hoặc Clipboard. Toàn bộ những gì bạn từng copy từ trước đến nay đều được lưu lại ở đây. Bạn có thể chọn lại bất kỳ đoạn text nào để dán mà không cần phải quay lại app cũ để copy lại lần nữa. Vừa nhanh, vừa không sợ mất dữ liệu. Thử ngay nhé!",
   "scenes": [
-    "Wi-Fi chậm lag vì có người dùng ké?",
-    "Cách chặn thiết bị lạ ngay trên điện thoại",
-    "Mạng mượt trở lại chỉ trong 1 nốt nhạc"
+    "Copy văn bản bị giới hạn?",
+    "Mở Bộ nhớ tạm ẩn trong bàn phím",
+    "Lưu hàng loạt, dán cực nhanh!"
   ],
-  "capcut_guide": {
-    "phan_1": "0-15s: Quay màn hình điện thoại vào ứng dụng quản lý modem hoặc cài đặt Wi-Fi, thêm hiệu ứng zoom phóng to vào phần danh sách thiết bị.",
-    "phan_2": "15-40s: Thao tác nhấp vào nút chặn thiết bị lạ, chèn hiệu ứng âm thanh 'bụp' hoặc tiếng báo động vui nhộn.",
-    "phan_3": "40-50s: Hiển thị giao diện tốc độ mạng nhảy vọt với text động, kèm lời kêu gọi hành động."
-  },
-  "caption": "Mẹo nhỏ giúp bạn kiểm tra và đá bay kẻ xài chùa Wi-Fi nhà mình cực nhanh. #meocongnghe #wifi #thuthoidiendong #learnontiktok"
+  "capcut_guide": "Phần 1 (0-15s): Quay màn hình thao tác copy văn bản và chỉ ra giới hạn chỉ nhớ 1 đoạn. Phần 2 (15-35s): Hướng dẫn chi tiết các bước vào bàn phím bật Bộ nhớ tạm. Phần 3 (35-50s): Show thành quả lưu danh sách nhiều đoạn copy và dán liên tục cực mượt.",
+  "caption": "Mẹo dùng bàn phím cực đỉnh mà 90% người dùng bỏ quên! Lưu lại áp dụng ngay nhé. #mepodienthoai #meohay #congnghe #learnontiktok"
 }
