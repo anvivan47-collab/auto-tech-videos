@@ -1,16 +1,12 @@
 {
   "date": "2027-01-02",
-  "topic": "Sử dụng tính năng khoanh vùng tìm kiếm bằng AI trên điện thoại để tra cứu thông tin tức thì",
-  "voiceover": "Điện thoại bạn có đang tích hợp tính năng khoanh vùng tìm kiếm thông minh bằng AI chưa? Thay vì phải chụp màn hình rồi mở Google Lens cực kỳ mất thời gian, bạn chỉ cần giữ phím Home hoặc thanh điều hướng, sau đó dùng tay khoanh tròn bất kỳ món đồ, món ăn hay địa điểm nào đang hiển thị trên màn hình. Lập tức, kết quả sẽ hiện ra bên dưới với độ chính xác tuyệt đối. Cách này giúp bạn tra cứu giá cả, tên sản phẩm hoặc dịch thuật nhanh gấp ba lần bình thường. Thử ngay đi nhé!",
+  "topic": "Cách sử dụng tính năng Private Relay ẩn địa chỉ IP trên iPhone để lướt web an toàn",
+  "voiceover": "Lướt web nhưng sợ bị trang web theo dõi lịch sử tìm kiếm và địa chỉ IP thật? Hãy bật ngay tính năng ẩn danh cực đỉnh này trên iPhone nhé. Vào Cài đặt, chọn tên Apple ID của bạn, nhấn vào mục iCloud rồi chọn Tiếp sức riêng tư hay còn gọi là Private Relay. Gạt công tắc sang bật là xong. Tính năng này sẽ mã hóa mọi lưu lượng truy cập mạng của bạn, ẩn địa chỉ IP thực với các trang web. Từ nay bạn có thể thoải mái lướt web mà không sợ bị thu thập dữ liệu cá nhân hay quảng cáo bám đuôi phiền toái. Lưu lại và thử ngay nhé!",
   "scenes": [
-    "Khoanh tròn là tìm thấy ngay",
-    "Tiết kiệm thời gian tra cứu",
-    "Mẹo hay AI siêu đỉnh"
+    "Sợ bị theo dõi khi lướt web?",
+    "Bật ngay tính năng ẩn danh này trên iPhone",
+    "Lướt web cực an toàn, không sợ bị thu thập dữ liệu!"
   ],
-  "capcut_guide": {
-    "part_1": "Quay cận cảnh thao tác ngón tay giữ thanh điều hướng trên màn hình điện thoại.",
-    "part_2": "Chèn hiệu ứng zoom mượt mà vào đoạn khoanh tròn một sản phẩm bất kỳ trên màn hình.",
-    "part_3": "Hiển thị kết quả tìm kiếm Google hiện ra ngay lập tức với hiệu ứng pop-up."
-  },
-  "caption": "Cách dùng tính năng khoanh vùng tìm kiếm bằng AI siêu nhanh trên điện thoại mà bạn nên biết! #meocongnghe #meprovat #AI #search #congnghe"
+  "capcut_guide": "Phần 1 (0-15s): Quay màn hình thao tác vào Cài đặt và iCloud trên iPhone với hiệu ứng phóng to. Phần 2 (15-35s): Cận cảnh thao tác bật tính năng Private Relay kèm hiệu ứng âm thanh click. Phần 3 (35-50s): Chèn ảnh minh họa bảo mật mạng kết hợp text chuyển động mượt mà.",
+  "caption": "Mẹo bảo mật cực hay trên iPhone giúp bạn lướt web ẩn danh hoàn toàn, tránh bị theo dõi dữ liệu cá nhân. #meohay #iphone #baomat #ccongnghe #learnontiktok"
 }
